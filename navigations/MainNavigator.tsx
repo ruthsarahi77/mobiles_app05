@@ -1,9 +1,10 @@
-import {createStackNavigator } from '@react-navigation/stack';
+
 import { createMaterialTopTabNavigator } from '@react-navigation/material-top-tabs';
 import WelcomeScreen from '../screens/WelcomeScreen';
 import PokemonScreen from '../screens/PokemonScreen';
 import SuscripcionScreen from '../screens/SuscripcionScreen';
 import { NavigationContainer } from '@react-navigation/native';
+import { createStackNavigator } from '@react-navigation/stack';
 
 const Stack = createStackNavigator();
 const Top = createMaterialTopTabNavigator();
